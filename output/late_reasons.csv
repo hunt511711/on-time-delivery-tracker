@@ -1,0 +1,17 @@
+dc_code,reason,late_deliveries
+DC02,Traffic,49
+DC02,Weather,45
+DC02,Loading delay,33
+DC02,Prior stop delay,27
+DC02,Not coded,20
+DC02,Driver hours,14
+DC02,Late dispatch,13
+DC02,Store closed,10
+DC05,Late dispatch,72
+DC05,Traffic,32
+DC05,Weather,19
+DC05,Loading delay,16
+DC05,Not coded,16
+DC05,Prior stop delay,10
+DC05,Store closed,9
+DC05,Driver hours,5
